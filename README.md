@@ -1,30 +1,4 @@
----
-language:
-  - en
-  - zh
-  - de
-  - it
-  - pt
-  - es
-  - ja
-  - ko
-  - fr
-  - ru
-license: apache-2.0
-tags:
-  - text-to-speech
-  - tts
-  - rust
-  - pure-rust
-  - no-python
-  - qwen3-tts
-  - cpu-inference
-  - quantized
-  - q4
-base_model: Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice
-pipeline_tag: text-to-speech
-library_name: qora
----
+
 
 # QORA-TTS 0.6B - Pure Rust Text-to-Speech
 
